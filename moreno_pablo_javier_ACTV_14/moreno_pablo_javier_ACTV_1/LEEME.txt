@@ -1,0 +1,10 @@
+ACTIVIDAD 1 - Ingenieria directa
+
+Este ejercicio contiene el codigo Java generado a partir del diagrama UML de
+Punto, Circulo y Cono.
+
+Para probarlo:
+
+javac -d bin src\*.java
+java -cp bin Main
+

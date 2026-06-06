@@ -1,0 +1,25 @@
+@startuml
+class Punto {
+  - x: float
+  - y: float
+  + imprimir(): void
+}
+
+class Circulo {
+  - centro: Punto
+  - radio: float
+  + area(): float
+  + imprimir(): void
+}
+
+class Cono {
+  - base: Circulo
+  - altura: float
+  - color: String
+  + getBase(): Circulo
+  + imprimir(): void
+}
+
+Cono "1" --> "1" Circulo
+Circulo "1" --> "1" Punto
+@enduml

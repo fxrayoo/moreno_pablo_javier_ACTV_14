@@ -1,0 +1,39 @@
+@startuml
+abstract class Persona {
+  # codigo: String
+  # nombre: String
+  # fechaNacimiento: String
+  # telefono: String
+}
+
+class Cliente {
+  - empresaTrabajo: String
+  - comision: double
+}
+
+class Empleado {
+  - fechaAlta: String
+  - salario: double
+}
+
+class Director {
+  - comisionDireccion: double
+  + agregarEmpleado(empleado: Empleado): void
+}
+
+class Empresa {
+  - cif: String
+  - razonSocial: String
+  - direccion: String
+  - telefono: String
+  + agregarCliente(cliente: Cliente): void
+  + agregarEmpleado(empleado: Empleado): void
+}
+
+Persona <|-- Cliente
+Persona <|-- Empleado
+Empleado <|-- Director
+Empresa "1" --> "0..*" Cliente
+Empresa "1" --> "0..*" Empleado
+Director "1" --> "0..*" Empleado
+@enduml

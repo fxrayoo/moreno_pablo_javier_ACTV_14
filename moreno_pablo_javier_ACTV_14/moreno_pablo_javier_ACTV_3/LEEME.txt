@@ -1,0 +1,27 @@
+ACTIVIDAD 3 - Diagrama de clases UML
+
+Clases:
+
+Pedido
+- fechaRecibido: String
+- precio: double
+- cantidad: int
+- despachar(): void
+- cerrar(): void
+
+Producto
+- cantidad: int
+- precio: double
+- correcto: boolean
+
+Cliente
+- nombre: String
+- direccion: String
+
+Relaciones:
+
+- Un Cliente puede tener 0 o mas Pedidos.
+- Cada Pedido pertenece a 1 Cliente.
+- Un Pedido puede estar relacionado con 0 o mas Productos.
+- Cada Producto pertenece a 1 Pedido.
+

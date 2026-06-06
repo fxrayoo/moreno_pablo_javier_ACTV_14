@@ -1,0 +1,23 @@
+@startuml
+class Cliente {
+  - nombre: String
+  - direccion: String
+}
+
+class Pedido {
+  - fechaRecibido: String
+  - precio: double
+  - cantidad: int
+  + despachar(): void
+  + cerrar(): void
+}
+
+class Producto {
+  - cantidad: int
+  - precio: double
+  - correcto: boolean
+}
+
+Cliente "1" --> "0..*" Pedido
+Pedido "1" --> "0..*" Producto
+@enduml

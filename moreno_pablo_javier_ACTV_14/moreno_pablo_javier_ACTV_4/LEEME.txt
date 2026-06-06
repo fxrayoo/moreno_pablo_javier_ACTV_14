@@ -1,0 +1,16 @@
+ACTIVIDAD 4 - Casos de uso: venta online de electrodomesticos
+
+Actores:
+
+- Administrador
+- Usuario no registrado
+- Usuario registrado
+
+Operaciones:
+
+- El Administrador puede anadir, editar, ver, listar y eliminar electrodomesticos.
+- El Usuario no registrado puede ver y listar electrodomesticos.
+- El Usuario registrado puede comprar electrodomesticos.
+- El Usuario registrado es una especializacion del Usuario no registrado, porque
+  tambien puede consultar la informacion disponible.
+

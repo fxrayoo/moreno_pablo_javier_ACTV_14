@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+
+actor Usuario
+
+usecase "Crear figura" as Crear
+usecase "Seleccionar figura" as Seleccionar
+usecase "Borrar figura" as Borrar
+usecase "Transformar figura" as Transformar
+usecase "Editar propiedades" as Editar
+usecase "Trasladar" as Trasladar
+usecase "Rotar" as Rotar
+usecase "Escalar" as Escalar
+
+Usuario --> Crear
+Usuario --> Seleccionar
+Usuario --> Borrar
+Usuario --> Transformar
+Usuario --> Editar
+
+Borrar ..> Seleccionar : <<uses>>
+Transformar ..> Seleccionar : <<uses>>
+Editar ..> Seleccionar : <<uses>>
+
+Trasladar ..> Transformar : <<extends>>
+Rotar ..> Transformar : <<extends>>
+Escalar ..> Transformar : <<extends>>
+@enduml

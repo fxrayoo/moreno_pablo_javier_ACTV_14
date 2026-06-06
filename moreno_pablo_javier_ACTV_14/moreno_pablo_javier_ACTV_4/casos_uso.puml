@@ -1,0 +1,25 @@
+@startuml
+left to right direction
+
+actor Administrador
+actor "Usuario no registrado" as NoRegistrado
+actor "Usuario registrado" as Registrado
+
+Registrado --|> NoRegistrado
+
+usecase "Anadir electrodomestico" as UC1
+usecase "Editar electrodomestico" as UC2
+usecase "Ver electrodomestico" as UC3
+usecase "Listar electrodomestico" as UC4
+usecase "Eliminar electrodomestico" as UC5
+usecase "Comprar electrodomestico" as UC6
+
+Administrador --> UC1
+Administrador --> UC2
+Administrador --> UC3
+Administrador --> UC4
+Administrador --> UC5
+NoRegistrado --> UC3
+NoRegistrado --> UC4
+Registrado --> UC6
+@enduml

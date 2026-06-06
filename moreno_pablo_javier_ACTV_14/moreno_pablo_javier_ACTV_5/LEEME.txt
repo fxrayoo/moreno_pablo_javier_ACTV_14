@@ -1,0 +1,19 @@
+ACTIVIDAD 5 - Casos de uso: Figuras2D
+
+Actor:
+
+- Usuario
+
+Operaciones:
+
+- Crear figura.
+- Seleccionar figura.
+- Borrar figura.
+- Transformar figura.
+- Editar propiedades de figura.
+
+Relaciones:
+
+- Para borrar, transformar o editar propiedades, primero se selecciona una figura.
+- Transformar figura se puede ampliar con trasladar, rotar o escalar.
+

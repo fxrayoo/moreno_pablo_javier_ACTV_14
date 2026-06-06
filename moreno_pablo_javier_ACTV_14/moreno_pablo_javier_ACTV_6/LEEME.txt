@@ -1,0 +1,14 @@
+ACTIVIDAD 6 - Gestion de empresas, empleados y clientes
+
+Este ejercicio contiene el codigo Java del diseno pedido:
+
+- Empresa contiene clientes y empleados.
+- Persona es abstracta y guarda los datos comunes.
+- Cliente y Empleado heredan de Persona.
+- Director hereda de Empleado.
+- Director tiene varios empleados a cargo y cobra una comision.
+
+Para comprobar que compila:
+
+javac -d bin src\*.java
+

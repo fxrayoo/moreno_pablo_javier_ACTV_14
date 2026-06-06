@@ -1,0 +1,10 @@
+ACTIVIDAD 2 - Ingenieria inversa
+
+Este ejercicio parte de las clases Cono y Circulo. Se anade la clase Punto y se
+modifica Circulo para guardar el punto central.
+
+Para probarlo:
+
+javac -d bin src\*.java
+java -cp bin Main
+
